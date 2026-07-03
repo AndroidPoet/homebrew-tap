@@ -5,13 +5,13 @@
 class PlayconsoleCli < Formula
   desc "Fast, lightweight, and scriptable CLI for Google Play Console"
   homepage "https://github.com/AndroidPoet/playconsole-cli"
-  version "0.5.14"
+  version "0.5.15"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.14/playconsole-cli_0.5.14_darwin_amd64.tar.gz"
-      sha256 "383c33b29abb8459779f1679c3a491eddddd0f9c9c3338d1477215381fd0d2be"
+      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.15/playconsole-cli_0.5.15_darwin_amd64.tar.gz"
+      sha256 "db233a67d0a224964c5ca85b21c69064fe0ec7ff1c902c4f7e86a1f0b6239c32"
 
       def install
         bin.install "playconsole-cli"
@@ -19,8 +19,8 @@ class PlayconsoleCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.14/playconsole-cli_0.5.14_darwin_arm64.tar.gz"
-      sha256 "79de3acd6c5cf8ed7a72b45ecfc5b3581a6d35f59890b3fa009c6d331b91b9e5"
+      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.15/playconsole-cli_0.5.15_darwin_arm64.tar.gz"
+      sha256 "0041fa97e283dbdf9789a02159d4a54fd615715b060ccb1b7b98fc3b447d7c41"
 
       def install
         bin.install "playconsole-cli"
@@ -31,16 +31,16 @@ class PlayconsoleCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.14/playconsole-cli_0.5.14_linux_amd64.tar.gz"
-      sha256 "ba047082886630504cdd854f34aa5476966e44aef1586b8019d8cb99a39027c4"
+      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.15/playconsole-cli_0.5.15_linux_amd64.tar.gz"
+      sha256 "1f96ce918160b52173ba2803e2df0d91cd036d58c12f9c7ab255fbb19625685b"
       def install
         bin.install "playconsole-cli"
         bin.install_symlink "playconsole-cli" => "gpc"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.14/playconsole-cli_0.5.14_linux_arm64.tar.gz"
-      sha256 "f609e7754f4c70fbad64ffbcdca2bfd275fe682773b2114250c215154d059d79"
+      url "https://github.com/AndroidPoet/playconsole-cli/releases/download/v0.5.15/playconsole-cli_0.5.15_linux_arm64.tar.gz"
+      sha256 "d6feee6d53a4542ff25b1ef33314c32b2a5afdca239980c46c6bf5102637b55f"
       def install
         bin.install "playconsole-cli"
         bin.install_symlink "playconsole-cli" => "gpc"
